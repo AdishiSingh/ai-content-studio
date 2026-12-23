@@ -1,3 +1,7 @@
+## 🚀 Live Demo
+
+[Try AI Content Studio](https://adishi-ai-content-studio.streamlit.app)
+
 # 🚀 AI Content Studio
 
 An AI-powered content creation application that transforms raw ideas into polished, engaging YouTube scripts and natural Hinglish content using **LangGraph, Groq and Streamlit**.
@@ -208,7 +212,9 @@ Through this project, I explored:
 
 **Adishi Singh**
 
-[GitHub](https://github.com/AdishiSingh)
+GitHub: https://github.com/AdishiSingh/ai-content-studio
+
+Live Demo: https://adishi-ai-content-studio.streamlit.app
 
 ---
 
